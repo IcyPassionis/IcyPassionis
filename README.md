@@ -5,7 +5,7 @@ I am IcyPassionis a solo game developer.
 
 ## Projects
 
-I am currently focused on Lively and Unnamed game project.
+I am currently focused on Lively(Text Based yearly Life Simulator) and Tribeward(Island colonization/building game).
 
 ### Open source projects I am working on:
 - Med Tracker: [`Med Tracker Github Page`](https://github.com/IcyPassionis/Med-Tracker)
@@ -19,5 +19,7 @@ I am currently focused on Lively and Unnamed game project.
 - Youtube(Music account): https://www.youtube.com/@IcyPassionis
 - Soundcloud: https://soundcloud.com/icypassionis
 - X Account: [`icypassionis`](https://x.com/icypassionis)
+- X Developer account: [`icypassionisdev`](https://x.com/icypassionisdev)
+- Bsky Developer account: [`icypassionisdev`](https://bsky.app/profile/icypassionisdev.bsky.social)
 - My Personal Website/Portfolio: https://icypassionis.github.io/
 - itch.io Account: https://icypassionis.itch.io/
